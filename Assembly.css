@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+body{
+    margin: 0;
+    background-color: #ececec;
+}
+.titulofaixa{
+    background-color: #ffffff;
+    font-family: Archivo Black;
+    display: flex;
+    margin: 0px;
+
+}
+.titulo{
+    color: #00599C;
+     margin: 20px;
+    font-size: 60px;
+}
+.img{
+    padding: 20px;
+    display: block;
+    width: auto; 
+    height: 80px;
+    object-fit: cover;
+    border: 3px solid #00599C;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 10px;
+}
+.conteudo1{
+    background-color: white;
+    border-top-left-radius: 15px; 
+    border-top-right-radius: 15px; 
+    border-bottom-left-radius: 0; 
+    border-bottom-right-radius: 0;
+    margin: 20px;
+    display: flex;
+    color: #00599C;
+    gap: 10px; 
+    align-items: center;
+    margin-bottom: 0;
+}
+.calendar{
+    padding-left: 40px;
+     height: 40px;
+    width: 40px;
+}
+h2{
+    font-weight: 700;
+    font-size: 40px;
+    font-family: Inter;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.p1{
+    text-indent: 70px;
+    font-family: Inter;
+   background-color: white;
+    margin: 20px;
+   padding: 30px;
+    display: flex;
+    color: #00599C;
+    gap: 10px; 
+    align-items: center;
+    font-size: 18px;
+    margin-top: 0;
+    border-top-left-radius: 0; 
+    border-top-right-radius: 0; 
+    border-bottom-left-radius: 15px; 
+    border-bottom-right-radius: 15px;
+}
+.tudinho{
+    display: flex;
+    flex-direction: column;
+    
+}
+.conteudo2{
+    background-color: white;
+    border-top-left-radius: 15px; 
+    border-top-right-radius: 15px; 
+    border-bottom-left-radius: 0; 
+    border-bottom-right-radius: 0;
+    margin: 20px;
+    display: flex;
+    color: #00599C;
+    gap: 10px; 
+    align-items: center;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+.engrenagens{
+     padding-left: 40px;
+     height: 40px;
+    width: 40px;
+
+}
+.p2{
+    text-indent: 70px;
+    font-family: Inter;
+   background-color: white;
+    margin: 20px;
+   padding: 30px;
+    display: flex;
+    color: #00599C;
+    gap: 10px; 
+    align-items: center;
+    font-size: 18px;
+    margin-top: 0;
+    border-top-left-radius: 0; 
+    border-top-right-radius: 0; 
+    border-bottom-left-radius: 15px; 
+    border-bottom-right-radius: 15px;
+    flex-direction: column;
+}
+.conteudo3{
+    background-color: white;
+    border-top-left-radius: 15px; 
+    border-top-right-radius: 15px; 
+    border-bottom-left-radius: 0; 
+    border-bottom-right-radius: 0;
+    margin: 20px;
+    display: flex;
+    color: #00599C;
+    gap: 10px; 
+    align-items: center;
+    margin-bottom: 0;
+    margin-top: 0;
+
+}
+.folder{
+    padding-left: 40px;
+     height: 40px;
+    width: 40px;
+
+}
+.p3{
+    text-indent: 70px;
+    font-family: Inter;
+   background-color: white;
+    margin: 20px;
+   padding: 30px;
+    display: flex;
+    color: #00599C;
+    gap: 10px; 
+    align-items: center;
+    font-size: 18px;
+    margin-top: 0;
+    border-top-left-radius: 0; 
+    border-top-right-radius: 0; 
+    border-bottom-left-radius: 15px; 
+    border-bottom-right-radius: 15px;
+    flex-direction: line; 
+    justify-content: space-between;
+}
